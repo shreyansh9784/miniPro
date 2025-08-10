@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Signup - VidSummarizer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+  <div class="logo"><a href="index.html">VidSummarizer</a></div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="login.html" class="nav-button">Login</a></li>
+    <li><button class="theme-toggle" id="theme-toggle">🌓</button></li>
+  </ul>
+</nav>
+
+  <main>
+    <form class="auth-form" action="/signup" method="POST">
+      <h2>Signup</h2>
+      <input type="text" name="name" placeholder="Enter your Name" required>
+      <input type="email" name="email" placeholder="Enter your Email" required>
+      <input type="password" name="password" placeholder="Create a Password" required>
+      <button type="submit">Signup</button>
+      <p>Already have an account? <a href="login.html">Login here</a></p>
+    </form>
+  </main>
+<script src="script.js"></script>
+</body>
+</html>
